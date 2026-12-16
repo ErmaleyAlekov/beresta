@@ -85,6 +85,7 @@ namespace suites
     void registerXsdSchemaPlacementTests(test::TestRunner& runner);
     void registerXsdGrammarTests(test::TestRunner& runner);
     void registerXsdComponentRulesTests(test::TestRunner& runner);
+    void registerSchemaBaseTests(test::TestRunner& runner);
     void registerXsdIdentityFieldTests(test::TestRunner& runner);
     void registerXsdDeepTests(test::TestRunner& runner);
     void registerXsdDeepSchemaTests(test::TestRunner& runner);

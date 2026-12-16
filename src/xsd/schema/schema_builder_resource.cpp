@@ -2,6 +2,7 @@
 #include "parser/resource_resolver.hpp"
 #include "parser/xml_parser.hpp"
 #include "i18n/i18n.hpp"
+#include <cwchar>
 
 namespace beresta::xsd::detail
 {
@@ -10,15 +11,24 @@ namespace beresta::xsd::detail
     static bool sameResource(const SchemaLoadOptions& options, const std::string& uri, const std::string& candidate)
     {
         if (uri == candidate) return true;
-#ifdef _WIN32
         if (dynamic_cast<FileResourceResolver*>(options.resolver) && !candidate.empty())
         {
+            const auto path = std::filesystem::u8path(uri);
+            const auto known = std::filesystem::u8path(candidate);
             std::error_code ec;
-            return std::filesystem::equivalent(std::filesystem::u8path(uri), std::filesystem::u8path(candidate), ec);
-        }
+            // Относительные ссылки в одной схеме могут иметь разные базы.
+            // Relative references in the same schema can have different bases.
+            if (path.parent_path() != known.parent_path())
+            {
+#ifdef _WIN32
+                if (_wcsicmp(path.parent_path().c_str(), known.parent_path().c_str()) != 0) return false;
+                if (!std::filesystem::equivalent(path.parent_path(), known.parent_path(), ec)) return false;
 #else
-        (void)options;
+                return false;
 #endif
+            }
+            return std::filesystem::equivalent(path, known, ec);
+        }
         return false;
     }
 

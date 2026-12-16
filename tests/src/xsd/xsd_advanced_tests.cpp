@@ -104,6 +104,29 @@ namespace
         TEST_ASSERT(validator.isValid(beresta::XmlParser().parse("<code>ABC</code>")));
         TEST_ASSERT(!validator.isValid(beresta::XmlParser().parse("<code>ABCD</code>")));
     }
+
+    // Два имени одного файла не создают второе объявление.
+    // Two names for one file must not create a second declaration.
+    void testSchemaAlias()
+    {
+        const support::TestDirectory temporary("xsd_alias");
+        const auto& root = temporary.path;
+        const std::string schema = "<xs:schema xmlns:xs='http://www.w3.org/2001/XMLSchema'>"
+            "<xs:element name='root'/></xs:schema>";
+        support::writeTestFile(root / "base.xsd", schema);
+        support::writeTestFile(root / "main.xsd", "<xs:schema xmlns:xs='http://www.w3.org/2001/XMLSchema'>"
+            "<xs:include schemaLocation='base.xsd'/><xs:include schemaLocation='alias.xsd'/></xs:schema>");
+        std::error_code error;
+        std::filesystem::create_symlink("base.xsd", root / "alias.xsd", error);
+        if (error) std::filesystem::create_hard_link(root / "base.xsd", root / "alias.xsd");
+        beresta::FileResourceResolver resolver(root);
+        beresta::xsd::SchemaLoadOptions options;
+        options.resolver = &resolver;
+        TEST_ASSERT(beresta::xsd::Schema::fromFile(root / "main.xsd", options) != nullptr);
+        std::filesystem::remove(root / "alias.xsd");
+        support::writeTestFile(root / "alias.xsd", schema);
+        TEST_ASSERT_THROWS(beresta::xsd::Schema::fromFile(root / "main.xsd", options), beresta::DomException);
+    }
 }
 
 namespace suites
@@ -115,5 +138,6 @@ namespace suites
         runner.add("XSD: наследование, all, any, ID и их нарушения", testAdvancedRules);
         runner.add("XSD: проверка при разборе", testParserIntegration);
         runner.add("XSD: xs:include", testSchemaInclude);
+        runner.add("XSD: два имени одного файла схемы", testSchemaAlias);
     }
 }
