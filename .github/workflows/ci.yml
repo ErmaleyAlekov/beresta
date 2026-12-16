@@ -4,7 +4,7 @@
 #  Матрица покрывает всё, что попадает в релиз: Linux x64 и arm64, Windows
 #  x64 и arm64 (MSVC), macOS universal (Intel + Apple Silicon, вторая
 #  архитектура проверяется через Rosetta), WebAssembly. Отдельно —
-#  санитайзеры (ASan, UBSan, LeakSanitizer) и W3C XML Conformance Test Suite.
+#  санитайзеры (ASan, UBSan, LeakSanitizer) и W3C XML CTS / XSTS.
 #  Действия GitHub и setup-php зафиксированы по SHA коммита.
 # ============================================================================
 #  Beresta CI: build and tests on every push and pull request
@@ -12,7 +12,7 @@
 #  The matrix covers everything that goes into a release: Linux x64 and arm64, Windows
 #  x64 and arm64 (MSVC), macOS universal (Intel + Apple Silicon, the second
 #  architecture is checked through Rosetta), WebAssembly. Separately —
-#  sanitizers (ASan, UBSan, LeakSanitizer) and the W3C XML Conformance Test Suite.
+#  sanitizers (ASan, UBSan, LeakSanitizer) and the W3C XML CTS / XSTS.
 #  GitHub actions and setup-php are pinned to commit SHAs.
 # ============================================================================
 name: CI
@@ -190,18 +190,53 @@ jobs:
             binsan/beresta_tests
           ./binsan/beresta_tests
 
-  # ---- Соответствие стандарту: W3C XML Conformance Test Suite --------------------
-  # ---- Standard conformance: the W3C XML Conformance Test Suite --------------------
   conformance:
-    name: W3C XML Conformance
+    name: W3C XML CTS + XSTS
     runs-on: ubuntu-24.04
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-      # Прогонщик всегда возвращает 0 (провалы — в отчёте), поэтому CI сам
-      # проверяет строку ИТОГО: третий столбец — число провалов, он обязан быть 0
-      # The runner always returns 0 (failures go to the report), so CI itself
-      # checks the ИТОГО (total) line: the third column is the failure count, it must be 0
-      - name: make fetch && make run
+        with:
+          persist-credentials: false
+      - name: Наборы W3C / W3C suites
         run: |
-          cd tests/conformance && make fetch && make -j"$(nproc)" run | tee run.log
-          awk '/ИТОГО/ { found = 1; if ($3 != 0) exit 1 } END { if (!found) exit 1 }' run.log
+          make -C tests/conformance fetch
+          make -C tests/xsts fetch
+      - name: Проверка результатов и списка расхождений / Verify results and failure IDs
+        run: |
+          python3 -B tools/run_metrics.py -j 2 results
+          python3 -B tools/update_metrics.py results
+          git diff --stat
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always()
+        with:
+          name: test-results
+          path: results/
+          if-no-files-found: error
+          overwrite: true
+
+  update-metrics:
+    name: Обновление документации / Update test metrics
+    needs: [linux, windows, macos, wasm, sanitizers, conformance]
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: test-results
+          path: results
+      - name: Записать изменения в main / Commit updates to main
+        run: |
+          python3 -B tools/update_metrics.py results
+          git add -- README.md README.en.md docs/comparison.md docs/comparison.en.md site/index.html \
+            tests/xsts/README.md tests/xsts/xsts_report.md tests/conformance/conformance_report.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'docs: обновить результаты тестов / refresh test results'
+          git push origin HEAD:refs/heads/main
