@@ -391,6 +391,8 @@ namespace beresta::i18n
         {Message::LANGUAGE_UNKNOWN, "an unknown message language \"{0}\"; available: {1}"},
         {Message::SCHEMA_ANNOTATION_POSITION, "xs:annotation in xs:{0} must be the first and the only one"},
         {Message::SCHEMA_CHILD_NOT_ALLOWED, "xs:{0} is not allowed inside xs:{1}"},
+            {Message::SCHEMA_CONTENT_INCOMPLETE, "missing required child in xs:{0} ({1})"},
+            {Message::SCHEMA_COMPONENT_CONSTRAINT, "XML Schema rule {0} violated by component '{1}'"},
         {Message::SCHEMA_NOT_NCNAME, "the value {0}=\"{1}\" is not an NCName"},
         {Message::SCHEMA_DUPLICATE_ID, "a duplicate id \"{0}\" in the schema document"},
         {Message::SCHEMA_ALL_OCCURS, "minOccurs and maxOccurs of xs:all can only be 0 or 1"},

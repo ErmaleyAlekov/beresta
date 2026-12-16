@@ -10,7 +10,7 @@
 <body>
 <header class="site-head">
   <div class="wrap">
-    <a class="brand" href="index.html">«Берёста»<small>beresta 2.3.0</small></a>
+    <a class="brand" href="index.html">«Берёста»<small>beresta 2.4.0</small></a>
     <nav class="site-nav" aria-label="Разделы сайта">
       <a href="index.html" aria-current="page">О продукте</a>
       <a href="download.html">Скачать</a>
@@ -24,7 +24,7 @@
     <h1>XML-библиотека «Берёста»</h1>
     <p class="lead">Программа для ЭВМ «XML-библиотека „Берёста“ (beresta)» — библиотека на языке C++17 без единой сторонней зависимости: разбор и проверка XML, дерево документа (DOM), потоковая обработка (SAX), DTD, XML Schema, XPath 1.0, XInclude и запись XML. Через плоский Си-интерфейс ей пользуются программы на C, Java, C#, Python, Node.js и WebAssembly.</p>
     <ul class="badges">
-      <li>Версия 2.3.0</li>
+      <li>Версия 2.4.0</li>
       <li>Лицензия MIT</li>
       <li>Бесплатно</li>
       <li>Сообщения на русском языке</li>
@@ -37,7 +37,7 @@
 
     <h2>Возможности</h2>
     <div class="grid">
-      <div class="card"><h3>Разбор XML 1.0</h3><p>100 % применимых случаев W3C XML Conformance Test Suite, пространства имён, восемь кодировок, включая windows-1251, KOI8-R и IBM866.</p></div>
+      <div class="card"><h3>Разбор XML 1.0</h3><p>100 % применимых случаев W3C XML Conformance Test Suite (2 001 из 2 001, ещё 584 пропущены), пространства имён, восемь кодировок, включая windows-1251, KOI8-R и IBM866.</p></div>
       <div class="card"><h3>DOM и SAX</h3><p>Компактное дерево с переносом узлов между документами и потоковый разбор, память которого не зависит от размера документа.</p></div>
       <div class="card"><h3>DTD и XML Schema</h3><p>Проверка по DTD и XSD 1.0 с ключами, группами замены и утверждениями <code>xs:assert</code> из XSD 1.1 — по дереву, при разборе или потоком без дерева.</p></div>
       <div class="card"><h3>XPath 1.0</h3><p>Все 13 осей и 27 функций, переменные, префиксы, скомпилированные выражения для многократного вызова из разных потоков.</p></div>
@@ -50,9 +50,9 @@
       <table>
         <thead><tr><th>Стандарт</th><th>Поддержка</th></tr></thead>
         <tbody>
-          <tr><td>XML 1.0 (5-я редакция)</td><td>полностью; W3C XML Conformance — 100 % применимых случаев</td></tr>
+          <tr><td>XML 1.0 (5-я редакция)</td><td>полностью; W3C XML Conformance — 2 001 из 2 001 применимых, 584 пропуска</td></tr>
           <tr><td>Namespaces in XML</td><td>полностью</td></tr>
-          <tr><td>XML Schema 1.0</td><td>45 встроенных типов, фасеты, наследование, ключи, include/import/redefine; W3C XSTS — 98,6 % применимых случаев</td></tr>
+        <tr><td>XML Schema 1.0</td><td>45 встроенных типов, фасеты, наследование, ключи, include/import/redefine. W3C XSTS — 99,9 % применимых (38 154 из 38 178), 96,8 % всего набора (38 154 из 39 420). В числе применимых 24 расхождения. Отдельно учтены 357 ограничений и 885 пропусков.</td></tr>
           <tr><td>XML Schema 1.1</td><td><code>xs:assert</code>, <code>xs:assertion</code>, <code>xs:override</code>, <code>vc:minVersion</code>/<code>vc:maxVersion</code></td></tr>
           <tr><td>XPath 1.0</td><td>полностью</td></tr>
           <tr><td>XInclude 1.0</td><td><code>parse="xml"</code> и <code>"text"</code>, <code>xi:fallback</code>, XPointer <code>element()</code></td></tr>

@@ -1,4 +1,5 @@
 #include "xsd/internal/schema_builder.hpp"
+#include "xsd/internal/schema_constraints.hpp"
 #include "i18n/i18n.hpp"
 
 namespace beresta::xsd::detail
@@ -115,13 +116,30 @@ namespace beresta::xsd::detail
             std::vector<const Element*> model = schemaChildren(*entry.second.element);
             ComplexType scratch;
             checkNamedGroup(*entry.second.element);
-            if (!model.empty())
-                buildParticle(*model.front(), *entry.second.source, scratch, 1);
+            if (model.empty()) continue;
+            scratch.particle = buildParticle(*model.front(), *entry.second.source, scratch, 1);
+            auto changed = _redefinitions.find(entry.second.element);
+            if (changed == _redefinitions.end() || !selfReferences(*entry.second.element, entry.first).empty()) continue;
+            const auto& original = changed->second.original;
+            auto previous = schemaChildren(*original.element);
+            if (previous.empty()) continue;
+            ComplexType base;
+            base.particle = buildParticle(*previous.front(), *original.source, base, 1);
+            if (!coveredNames(scratch, base))
+                fail(*entry.second.element, i18n::format(i18n::Message::SCHEMA_INVALID_ATTRIBUTE, {"name", entry.first.second}));
         }
         for (const auto& entry : _definitions["attributeGroup"])
         {
             ComplexType scratch;
-            buildAttributes(*entry.second.element, *entry.second.source, scratch, 1);
+            const auto& group = entry.second;
+            applyAttributeWildcard(scratch, buildAttributes(*group.element, *group.source, scratch, 1));
+            auto changed = _redefinitions.find(group.element);
+            if (changed == _redefinitions.end() || !selfReferences(*group.element, entry.first).empty()) continue;
+            ComplexType base;
+            const auto& original = changed->second.original;
+            applyAttributeWildcard(base, buildAttributes(*original.element, *original.source, base, 1));
+            if (!restrictsAttributes(scratch, base, false))
+                fail(*group.element, i18n::format(i18n::Message::SCHEMA_INVALID_ATTRIBUTE, {"name", entry.first.second}));
         }
     }
 

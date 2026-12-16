@@ -35,6 +35,8 @@ namespace
         suites::registerXsdValueConstraintTests, suites::registerXsdIdentityFieldTests,
         suites::registerXsdSchemaRulesTests, suites::registerXsdLeafDeclarationTests,
         suites::registerXsdSchemaPlacementTests,
+        suites::registerXsdGrammarTests,
+        suites::registerXsdComponentRulesTests,
         suites::registerXsdAssertTests, suites::registerXsdAssertRulesTests, suites::registerXsdAssertValueTests,
         suites::registerXsdAssertXPathTests, suites::registerXsdAssertSchemaTests,
         suites::registerXsdAssertParallelTests, suites::registerXsdRegexUnicodeTests, suites::registerXsdRegexSyntaxTests, suites::registerXsdRegexTableTests,

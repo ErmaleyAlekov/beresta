@@ -64,20 +64,13 @@ namespace
         }
     }
 
-    /*
-    ** Выражение вне грамматики XSD (здесь "a//b") при разборе в DOM
-    ** вычисляет XPath по дереву, а без дерева такое ограничение не
-    ** проверить — SAX сообщает об этом один раз, называя ограничение.
-    **
-    ** An expression outside the XSD grammar (here "a//b") is evaluated by XPath over
-    ** the tree when parsing into a DOM, but without a tree such a constraint cannot be
-    ** checked — SAX reports it once, naming the constraint.
-    */
-    void testUnstreamableConstraint()
+    // Путь .//i должен обнаружить дубли на разных глубинах и в SAX, и в DOM.
+    // The .//i path must detect duplicates at different depths in SAX and DOM.
+    void testDescendantConstraint()
     {
         const std::string xsd = "<xs:schema xmlns:xs=\"http://www.w3.org/2001/XMLSchema\"><xs:element name=\"r\">"
             "<xs:complexType><xs:sequence><xs:any processContents=\"skip\" maxOccurs=\"unbounded\"/></xs:sequence>"
-            "</xs:complexType><xs:unique name=\"deepItems\"><xs:selector xpath=\"g//i\"/><xs:field xpath=\"@a\"/>"
+            "</xs:complexType><xs:unique name=\"deepItems\"><xs:selector xpath=\".//i\"/><xs:field xpath=\"@a\"/>"
             "</xs:unique></xs:element></xs:schema>";
         support::SchemaRuns runs = support::runSchemaModes(xsd, "<r><g><i a=\"1\"/><h><i a=\"1\"/></h></g></r>");
 
@@ -85,7 +78,8 @@ namespace
         TEST_ASSERT(runs.parsed.front().message.find("deepItems") != std::string::npos);
         TEST_ASSERT(runs.sax.size() == 1);
         TEST_ASSERT(runs.sax.front().message.find("\"deepItems\"") != std::string::npos);
-        TEST_ASSERT(runs.sax.front().message.find("/r: ") != std::string::npos);
+        TEST_ASSERT_EQ(support::describeDiagnostics(runs.sax), support::describeDiagnostics(runs.parsed));
+        TEST_ASSERT(support::sameDiagnostics(runs.parsed, runs.tree));
     }
 
     /*
@@ -143,7 +137,7 @@ namespace suites
     {
         runner.add("XSD: поля вложенных целей", testNestedElementFields);
         runner.add("XSD поток: ключи SAX совпадают с ключами по дереву", testStreamingKeysAgree);
-        runner.add("XSD поток: ограничение вне грамматики XSD", testUnstreamableConstraint);
+        runner.add("XSD поток: дубли на разных глубинах", testDescendantConstraint);
         runner.add("XSD поток: ValidatingHandler перед DomBuilder", testHandlerBeforeDomBuilder);
     }
 }

@@ -1,0 +1,401 @@
+﻿Вердикт,Причина,ID,Файл,Правило
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idD014/idD014,msData/identityConstraint/idD014.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idE014/idE014,msData/identityConstraint/idE014.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idI003/idI003,msData/identityConstraint/idI003.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idI010/idI010,msData/identityConstraint/idI010.xsd,c-general-xpath-ns
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idI028/idI028,msData/identityConstraint/idI028.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idI038/idI038,msData/identityConstraint/idI038.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idI145/idI145,msData/identityConstraint/idI145.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idI146/idI146,msData/identityConstraint/idI146.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idI147/idI147,msData/identityConstraint/idI147.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idI148/idI148,msData/identityConstraint/idI148.xsd,c-selector-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idI149/idI149,msData/identityConstraint/idI149.xsd,c-selector-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idI150/idI150,msData/identityConstraint/idI150.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idI151/idI151,msData/identityConstraint/idI151.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idI152/idI152,msData/identityConstraint/idI152.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idJ005/idJ005,msData/identityConstraint/idJ005.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idJ011/idJ011,msData/identityConstraint/idJ011.xsd,c-general-xpath-ns
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idJ036/idJ036,msData/identityConstraint/idJ036.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idJ052/idJ052,msData/identityConstraint/idJ052.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idJ056/idJ056,msData/identityConstraint/idJ056.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idJ205/idJ205,msData/identityConstraint/idJ205.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idJ206/idJ206,msData/identityConstraint/idJ206.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idJ207/idJ207,msData/identityConstraint/idJ207.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idJ208/idJ208,msData/identityConstraint/idJ208.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idJ209/idJ209,msData/identityConstraint/idJ209.xsd,c-general-xpath
+Ошибка,XPath ограничений идентичности,MS-IdentityConstraint2006-07-15/idJ210/idJ210,msData/identityConstraint/idJ210.xsd,c-general-xpath
+Ошибка,Атрибуты при ограничении типа,MS-Attribute2006-07-15/attZ006/attZ006,msData/attribute/attZ006.xsd,derivation-ok-restriction.2.1.1
+Ошибка,Атрибуты при ограничении типа,MS-Attribute2006-07-15/attZ011/attZ011,msData/attribute/attZ011.xsd,derivation-ok-restriction.2.1.1
+Ошибка,Атрибуты при ограничении типа,MS-Attribute2006-07-15/attZ012/attZ012,msData/attribute/attZ012.xsd,derivation-ok-restriction.3
+Ошибка,Атрибуты при ограничении типа,MS-AttributeGroup2006-07-15/attgC028/attgC028,msData/attributeGroup/attgC028.xsd,derivation-ok-restriction.2.2.a
+Ошибка,Атрибуты при ограничении типа,MS-ComplexType2006-07-15/ctO004/ctO004,msData/complexType/ctO004.xsd,derivation-ok-restriction.2.2.b
+Ошибка,Атрибуты при ограничении типа,MS-ComplexType2006-07-15/ctO005/ctO005,msData/complexType/ctO005.xsd,derivation-ok-restriction.4.1
+Ошибка,Атрибуты при ограничении типа,MS-ComplexType2006-07-15/ctO007/ctO007,msData/complexType/ctO007.xsd,derivation-ok-restriction.4.2
+Ошибка,Атрибуты при ограничении типа,MS-Errata102006-07-15/errC009/errC009,msData/errata10/errC009.xsd,derivation-ok-restriction.4.3
+Ошибка,Атрибуты при ограничении типа,MS-Particles2006-07-15/particlesZ013/particlesZ013,msData/particles/particlesZ013.xsd,derivation-ok-restriction.2.1.2
+Ошибка,Атрибуты при ограничении типа,MS-Particles2006-07-15/particlesZ017/particlesZ017,msData/particles/particlesZ017.xsd,derivation-ok-restriction.2.1.1
+Ошибка,Атрибуты при ограничении типа,MS-Particles2006-07-15/particlesZ030_d/particlesZ030_d,msData/particles/particlesZ030_d.xsd,derivation-ok-restriction.2.1.1
+Ошибка,Группа all,MS-Additional2006-07-15/addB089/addB089,msData/additional/addB089.xsd,cos-all-limited.1.2
+Ошибка,Группа all,MS-ComplexType2006-07-15/ctH013/ctH013,msData/complexType/ctH013.xsd,cos-all-limited.1.2
+Ошибка,Группа all,MS-ComplexType2006-07-15/ctH019/ctH019,msData/complexType/ctH019.xsd,cos-all-limited.1.2
+Ошибка,Группа all,MS-ComplexType2006-07-15/ctH020/ctH020,msData/complexType/ctH020.xsd,cos-all-limited.1.2
+Ошибка,Группа all,MS-ComplexType2006-07-15/ctH021/ctH021,msData/complexType/ctH021.xsd,cos-all-limited.1.2
+Ошибка,Группа all,MS-ComplexType2006-07-15/ctH022/ctH022,msData/complexType/ctH022.xsd,cos-all-limited.1.2
+Ошибка,Группа all,MS-ComplexType2006-07-15/ctH023/ctH023,msData/complexType/ctH023.xsd,cos-all-limited.1.2
+Ошибка,Группа all,MS-Particles2006-07-15/particlesEa025/particlesEa025,msData/particles/particlesEa025.xsd,cos-all-limited.1.2
+Ошибка,Группа all,MS-Particles2006-07-15/particlesFb002/particlesFb002,msData/particles/particlesFb002.xsd,cos-all-limited.1.2
+Ошибка,Дубли атрибутов,MS-Attribute2006-07-15/attQ009/attQ009,msData/attribute/attQ009.xsd,ct-props-correct.4
+Ошибка,Дубли атрибутов,MS-Attribute2006-07-15/attQ011/attQ011,msData/attribute/attQ011.xsd,ag-props-correct.2
+Ошибка,Дубли атрибутов,MS-Attribute2006-07-15/attQ012/attQ012,msData/attribute/attQ012.xsd,ag-props-correct.2
+Ошибка,Дубли атрибутов,MS-Attribute2006-07-15/attQ013/attQ013,msData/attribute/attQ013.xsd,ct-props-correct.4
+Ошибка,Дубли атрибутов,MS-Attribute2006-07-15/attQ017/attQ017,msData/attribute/attQ017.xsd,ct-props-correct.4
+Ошибка,Дубли атрибутов,MS-AttributeGroup2006-07-15/attgD006/attgD006,msData/attributeGroup/attgD006.xsd,ag-props-correct.2
+Ошибка,Дубли атрибутов,MS-AttributeGroup2006-07-15/attgD007/attgD007,msData/attributeGroup/attgD007.xsd,ag-props-correct.2
+Ошибка,Дубли атрибутов,MS-AttributeGroup2006-07-15/attgD009/attgD009,msData/attributeGroup/attgD009.xsd,ag-props-correct.2
+Ошибка,Дубли атрибутов,MS-ComplexType2006-07-15/ctM003/ctM003,msData/complexType/ctM003.xsd,ct-props-correct.4
+Ошибка,Дубли атрибутов,MS-Schema2006-07-15/schM8/schM8,msData/schema/schM8_a.xsd,ag-props-correct.2
+Ошибка,Дубль глобального компонента,MS-ComplexType2006-07-15/ctI002/ctI002,msData/complexType/ctI002.xsd,sch-props-correct.2
+Ошибка,Запрещённый атрибут,MS-Additional2006-07-15/addB082/addB082,msData/additional/addB082.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-Annotations2006-07-15/annotF009/annotF009,msData/annotations/annotF009.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-Attribute2006-07-15/attH001/attH001,msData/attribute/attH001.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-ComplexType2006-07-15/ctA042/ctA042,msData/complexType/ctA042.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-Element2006-07-15/elemK007/elemK007,msData/element/elemK007.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-Element2006-07-15/elemN006/elemN006,msData/element/elemN006.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-IdentityConstraint2006-07-15/idA035/idA035,msData/identityConstraint/idA035.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-IdentityConstraint2006-07-15/idB035/idB035,msData/identityConstraint/idB035.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-IdentityConstraint2006-07-15/idD006/idD006,msData/identityConstraint/idD006.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-IdentityConstraint2006-07-15/idE006/idE006,msData/identityConstraint/idE006.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-ModelGroups2006-07-15/mgA013/mgA013,msData/modelGroups/mgA013.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-Schema2006-07-15/schH4/schH4,msData/schema/schH4_a.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-Schema2006-07-15/schZ003_78029-c/schZ003_78029-c,msData/schema/78029c.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-SimpleType2006-07-15/stA008/stA008,msData/simpleType/stA008.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-SimpleType2006-07-15/stA009/stA009,msData/simpleType/stA009.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-SimpleType2006-07-15/stA010/stA010,msData/simpleType/stA010.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-SimpleType2006-07-15/stA011/stA011,msData/simpleType/stA011.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-SimpleType2006-07-15/stA012/stA012,msData/simpleType/stA012.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-SimpleType2006-07-15/stA013/stA013,msData/simpleType/stA013.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-Wildcards2006-07-15/wildI002/wildI002,msData/wildcards/wildI002.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-Wildcards2006-07-15/wildI003/wildI003,msData/wildcards/wildI003.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-Wildcards2006-07-15/wildQ002/wildQ002,msData/wildcards/wildQ002.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-Wildcards2006-07-15/wildQ003/wildQ003,msData/wildcards/wildQ003.xsd,s4s-att-not-allowed
+Ошибка,Запрещённый атрибут,MS-Wildcards2006-07-15/wildQ004/wildQ004,msData/wildcards/wildQ004.xsd,s4s-att-not-allowed
+Ошибка,Значение атрибута,MS-Annotations2006-07-15/annotF003/annotF003,msData/annotations/annotF003.xsd,s4s-att-invalid-value
+Ошибка,Значение атрибута,MS-Attribute2006-07-15/attA003/attA003,msData/attribute/attA003.xsd,s4s-att-invalid-value
+Ошибка,Значение атрибута,MS-Attribute2006-07-15/attA004/attA004,msData/attribute/attA004.xsd,s4s-att-invalid-value
+Ошибка,Значение атрибута,MS-Attribute2006-07-15/attA005/attA005,msData/attribute/attA005.xsd,s4s-att-invalid-value
+Ошибка,Значение атрибута,MS-Attribute2006-07-15/attA006/attA006,msData/attribute/attA006.xsd,s4s-att-invalid-value
+Ошибка,Значение атрибута,MS-Attribute2006-07-15/attKc018a/attKc018a,msData/attribute/attKc018a.xsd,s4s-att-invalid-value
+Ошибка,Значение атрибута,MS-Element2006-07-15/elemH003/elemH003,msData/element/elemH003.xsd,s4s-att-invalid-value
+Ошибка,Значение атрибута,MS-Element2006-07-15/elemH004/elemH004,msData/element/elemH004.xsd,s4s-att-invalid-value
+Ошибка,Значение атрибута,MS-Element2006-07-15/elemH005/elemH005,msData/element/elemH005.xsd,s4s-att-invalid-value
+Ошибка,Значение атрибута,MS-Element2006-07-15/elemH006/elemH006,msData/element/elemH006.xsd,s4s-att-invalid-value
+Ошибка,Значение атрибута,MS-IdentityConstraint2006-07-15/idA030/idA030,msData/identityConstraint/idA030.xsd,s4s-att-invalid-value
+Ошибка,Значение атрибута,MS-IdentityConstraint2006-07-15/idA032/idA032,msData/identityConstraint/idA032.xsd,s4s-att-invalid-value
+Ошибка,Значение атрибута,MS-IdentityConstraint2006-07-15/idB030/idB030,msData/identityConstraint/idB030.xsd,s4s-att-invalid-value
+Ошибка,Значение атрибута,MS-IdentityConstraint2006-07-15/idB032/idB032,msData/identityConstraint/idB032.xsd,s4s-att-invalid-value
+Ошибка,Значение атрибута,MS-IdentityConstraint2006-07-15/idC030/idC030,msData/identityConstraint/idC030.xsd,s4s-att-invalid-value
+Ошибка,Значение атрибута,MS-IdentityConstraint2006-07-15/idC032/idC032,msData/identityConstraint/idC032.xsd,s4s-att-invalid-value
+Ошибка,Однозначность модели UPA,MS-ModelGroups2006-07-15/mgQ001/mgQ001,msData/modelGroups/mgQ001.xsd,cos-nonambig
+Ошибка,Однозначность модели UPA,MS-ModelGroups2006-07-15/mgS002/mgS002,msData/modelGroups/mgS002.xsd,cos-nonambig
+Ошибка,Однозначность модели UPA,MS-ModelGroups2006-07-15/mgS003/mgS003,msData/modelGroups/mgS003.xsd,cos-nonambig
+Ошибка,Однозначность модели UPA,MS-ModelGroups2006-07-15/mgS004/mgS004,msData/modelGroups/mgS004.xsd,cos-nonambig
+Ошибка,Однозначность модели UPA,MS-ModelGroups2006-07-15/mgS005/mgS005,msData/modelGroups/mgS005.xsd,cos-nonambig
+Ошибка,Пространства имён import и include,MS-Additional2006-07-15/addB008/addB008,msData/additional/test65472.xsd,src-import.1.2
+Ошибка,Пространства имён import и include,MS-Additional2006-07-15/addB035/addB035,msData/additional/test71395.xsd,src-import.1.2
+Ошибка,Пространства имён import и include,MS-Group2006-07-15/groupA008/groupA008,msData/group/groupA008.xsd,src-import.1.2
+Ошибка,Пространства имён import и include,MS-Schema2006-07-15/schC2/schC2,msData/schema/schC2_a.xsd,src-include.2.1
+Ошибка,Пространства имён import и include,MS-Schema2006-07-15/schC5/schC5,msData/schema/schC5_a.xsd,src-include.2.1
+Ошибка,Пространства имён import и include,MS-Schema2006-07-15/schZ010/schZ010,msData/schema/schZ010.xsd,src-import.1.1
+Ошибка,Простые типы и фасеты,MS-Additional2006-07-15/addB110/addB110,msData/additional/test65911_1.xsd,cos-st-restricts.1.1
+Ошибка,Простые типы и фасеты,MS-Additional2006-07-15/addB111/addB111,msData/additional/test65911_2.xsd,cos-st-restricts.1.1
+Ошибка,Простые типы и фасеты,MS-SimpleType2006-07-15/stC031/stC031,msData/simpleType/stC031.xsd,src-simple-type.2.a
+Ошибка,Простые типы и фасеты,MS-SimpleType2006-07-15/stC032/stC032,msData/simpleType/stC032.xsd,src-simple-type.2.a
+Ошибка,Простые типы и фасеты,MS-SimpleType2006-07-15/stD018/stD018,msData/simpleType/stD018.xsd,src-simple-type.3.a
+Ошибка,Простые типы и фасеты,MS-SimpleType2006-07-15/stJ019/stJ019,msData/simpleType/stJ019.xsd,cos-st-restricts.2.1
+Ошибка,Простые типы и фасеты,MS-SimpleType2006-07-15/stZ005/stZ005,msData/simpleType/stZ005.xsd,cos-st-restricts.1.1
+Ошибка,Простые типы и фасеты,MS-SimpleType2006-07-15/stZ006/stZ006,msData/simpleType/stZ006.xsd,cos-st-restricts.1.1
+Ошибка,Простые типы и фасеты,MS-SimpleType2006-07-15/stZ010/stZ010,msData/simpleType/stZ010.xsd,cos-applicable-facets
+Ошибка,Простые типы и фасеты,MS-SimpleType2006-07-15/stZ011/stZ011,msData/simpleType/stZ011.xsd,cos-st-restricts.1.1
+Ошибка,Простые типы и фасеты,SType/st_variety00201m1/ST_variety00201m1,sunData/SType/ST_variety/ST_variety00201m/ST_variety00201m1.xsd,cos-st-restricts.2.1
+Ошибка,Согласованность объявлений EDC,MS-ModelGroups2006-07-15/mgR001/mgR001,msData/modelGroups/mgR001.xsd,cos-element-consistent
+Ошибка,Согласованность объявлений EDC,MS-ModelGroups2006-07-15/mgR008/mgR008,msData/modelGroups/mgR008.xsd,cos-element-consistent
+Ошибка,Согласованность объявлений EDC,MS-ModelGroups2006-07-15/mgR019/mgR019,msData/modelGroups/mgR019.xsd,cos-element-consistent
+Ошибка,Согласованность объявлений EDC,MS-ModelGroups2006-07-15/mgR020/mgR020,msData/modelGroups/mgR020.xsd,cos-element-consistent
+Ошибка,Согласованность объявлений EDC,MS-ModelGroups2006-07-15/mgR021/mgR021,msData/modelGroups/mgR021.xsd,cos-element-consistent
+Ошибка,Содержимое и базовый тип,MS-Additional2006-07-15/addB033/addB033,msData/additional/test71774.xsd,cos-ct-extends.1.4.3.2.2.1.a
+Ошибка,Содержимое и базовый тип,MS-Additional2006-07-15/addB036/addB036,msData/additional/test71847.xsd,cos-ct-extends.1.4.3.2.2.1.a
+Ошибка,Содержимое и базовый тип,MS-ComplexType2006-07-15/ctD001/ctD001,msData/complexType/ctD001.xsd,src-ct.2.1
+Ошибка,Содержимое и базовый тип,MS-ComplexType2006-07-15/ctD004/ctD004,msData/complexType/ctD004.xsd,src-ct.2.2
+Ошибка,Содержимое и базовый тип,MS-ComplexType2006-07-15/ctE003/ctE003,msData/complexType/ctE003.xsd,src-ct.2.1
+Ошибка,Содержимое и базовый тип,MS-ComplexType2006-07-15/ctE004/ctE004,msData/complexType/ctE004.xsd,src-ct.2.1
+Ошибка,Содержимое и базовый тип,MS-ComplexType2006-07-15/ctF006/ctF006,msData/complexType/ctF006.xsd,derivation-ok-restriction.5.4.1.2
+Ошибка,Содержимое и базовый тип,MS-ComplexType2006-07-15/ctF008/ctF008,msData/complexType/ctF008.xsd,cos-ct-extends.1.4.3.2.2.1.b
+Ошибка,Содержимое и базовый тип,MS-ComplexType2006-07-15/ctF009/ctF009,msData/complexType/ctF009.xsd,cos-ct-extends.1.4.3.2.2.1.b
+Ошибка,Содержимое и базовый тип,MS-ComplexType2006-07-15/ctJ002/ctJ002,msData/complexType/ctJ002.xsd,src-ct.1
+Ошибка,Содержимое и базовый тип,MS-ComplexType2006-07-15/ctJ003/ctJ003,msData/complexType/ctJ003.xsd,src-ct.1
+Ошибка,Содержимое и базовый тип,MS-ComplexType2006-07-15/ctK002/ctK002,msData/complexType/ctK002.xsd,src-ct.2.1
+Ошибка,Содержимое и базовый тип,MS-ComplexType2006-07-15/ctM001/ctM001,msData/complexType/ctM001.xsd,src-ct.2.1
+Ошибка,Содержимое и базовый тип,MS-ComplexType2006-07-15/ctZ010a/ctZ010a,msData/complexType/ctZ010a.xsd,cos-ct-extends.1.4.3.2.2.1.b
+Ошибка,Содержимое и базовый тип,MS-ComplexType2006-07-15/ctZ010d/ctZ010d,msData/complexType/ctZ010d.xsd,cos-ct-extends.1.4.3.2.2.1.a
+Ошибка,Содержимое и базовый тип,MS-ComplexType2006-07-15/ctZ010e/ctZ010e,msData/complexType/ctZ010e.xsd,derivation-ok-restriction.5.4.1.2
+Ошибка,Содержимое и базовый тип,MS-Group2006-07-15/groupH007v/groupH007v,msData/group/groupH007.xsd,derivation-ok-restriction.5.4.1.2
+Ошибка,Содержимое и базовый тип,MS-Particles2006-07-15/particlesZ011/particlesZ011,msData/particles/particlesZ011.xsd,src-ct.2.1
+Ошибка,Содержимое и базовый тип,MS-Particles2006-07-15/particlesZ018/particlesZ018,msData/particles/particlesZ018.xsd,derivation-ok-restriction.5.2.2.1
+Ошибка,Содержимое и базовый тип,MS-Particles2006-07-15/particlesZ039/particlesZ039,msData/particles/particlesZ039.xsd,derivation-ok-restriction.5.3 (W3C)
+Ошибка,Содержимое и базовый тип,MS-SimpleType2006-07-15/stZ009/stZ009,msData/simpleType/stZ009.xsd,src-ct.2.1
+Ошибка,Содержимое и базовый тип,suntest/xsd020.e/xsd020.e,sunData/combined/xsd020/xsd020.e.xsd,src-ct.2.1
+Ошибка,Ссылка на NOTATION,Notation/name00101m2/name00101m2,sunData/Notation/name/name00101m/name00101m2.xsd,src-resolve
+Ошибка,Структура и текст,MS-Additional2006-07-15/addB112/addB112,msData/additional/test65911_3.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-Attribute2006-07-15/attI006/attI006,msData/attribute/attI006.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-Attribute2006-07-15/attP001/attP001,msData/attribute/attP001.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-Attribute2006-07-15/attP002/attP002,msData/attribute/attP002.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-Attribute2006-07-15/attQ001/attQ001,msData/attribute/attQ001.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-Attribute2006-07-15/attQ002/attQ002,msData/attribute/attQ002.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-Attribute2006-07-15/attQ006/attQ006,msData/attribute/attQ006.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-AttributeGroup2006-07-15/attgD012/attgD012,msData/attributeGroup/attgD012.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-AttributeGroup2006-07-15/attgD037/attgD037,msData/attributeGroup/attgD037.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-AttributeGroup2006-07-15/attgD038/attgD038,msData/attributeGroup/attgD038.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-AttributeGroup2006-07-15/attgD039/attgD039,msData/attributeGroup/attgD039.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB005/ctB005,msData/complexType/ctB005.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB006/ctB006,msData/complexType/ctB006.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB007/ctB007,msData/complexType/ctB007.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB008/ctB008,msData/complexType/ctB008.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB009/ctB009,msData/complexType/ctB009.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB010/ctB010,msData/complexType/ctB010.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB011/ctB011,msData/complexType/ctB011.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB012/ctB012,msData/complexType/ctB012.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB013/ctB013,msData/complexType/ctB013.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB014/ctB014,msData/complexType/ctB014.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB015/ctB015,msData/complexType/ctB015.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB016/ctB016,msData/complexType/ctB016.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB019/ctB019,msData/complexType/ctB019.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB020/ctB020,msData/complexType/ctB020.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB021/ctB021,msData/complexType/ctB021.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB022/ctB022,msData/complexType/ctB022.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB023/ctB023,msData/complexType/ctB023.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB024/ctB024,msData/complexType/ctB024.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB025/ctB025,msData/complexType/ctB025.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB026/ctB026,msData/complexType/ctB026.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB027/ctB027,msData/complexType/ctB027.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB028/ctB028,msData/complexType/ctB028.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB029/ctB029,msData/complexType/ctB029.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB030/ctB030,msData/complexType/ctB030.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB033/ctB033,msData/complexType/ctB033.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB034/ctB034,msData/complexType/ctB034.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB035/ctB035,msData/complexType/ctB035.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB036/ctB036,msData/complexType/ctB036.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB037/ctB037,msData/complexType/ctB037.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB038/ctB038,msData/complexType/ctB038.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB044/ctB044,msData/complexType/ctB044.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB047/ctB047,msData/complexType/ctB047.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB048/ctB048,msData/complexType/ctB048.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB049/ctB049,msData/complexType/ctB049.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB050/ctB050,msData/complexType/ctB050.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB051/ctB051,msData/complexType/ctB051.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB052/ctB052,msData/complexType/ctB052.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB058/ctB058,msData/complexType/ctB058.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB061/ctB061,msData/complexType/ctB061.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB062/ctB062,msData/complexType/ctB062.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB063/ctB063,msData/complexType/ctB063.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB064/ctB064,msData/complexType/ctB064.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB065/ctB065,msData/complexType/ctB065.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB066/ctB066,msData/complexType/ctB066.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB072/ctB072,msData/complexType/ctB072.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB075/ctB075,msData/complexType/ctB075.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB076/ctB076,msData/complexType/ctB076.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB077/ctB077,msData/complexType/ctB077.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB078/ctB078,msData/complexType/ctB078.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB079/ctB079,msData/complexType/ctB079.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB080/ctB080,msData/complexType/ctB080.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB086/ctB086,msData/complexType/ctB086.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB089/ctB089,msData/complexType/ctB089.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB090/ctB090,msData/complexType/ctB090.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB091/ctB091,msData/complexType/ctB091.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB092/ctB092,msData/complexType/ctB092.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB093/ctB093,msData/complexType/ctB093.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB094/ctB094,msData/complexType/ctB094.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB099/ctB099,msData/complexType/ctB099.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB102/ctB102,msData/complexType/ctB102.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB103/ctB103,msData/complexType/ctB103.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB104/ctB104,msData/complexType/ctB104.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB105/ctB105,msData/complexType/ctB105.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB106/ctB106,msData/complexType/ctB106.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB107/ctB107,msData/complexType/ctB107.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB112/ctB112,msData/complexType/ctB112.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB115/ctB115,msData/complexType/ctB115.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB116/ctB116,msData/complexType/ctB116.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB117/ctB117,msData/complexType/ctB117.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB118/ctB118,msData/complexType/ctB118.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB119/ctB119,msData/complexType/ctB119.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB120/ctB120,msData/complexType/ctB120.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB121/ctB121,msData/complexType/ctB121.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB122/ctB122,msData/complexType/ctB122.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB123/ctB123,msData/complexType/ctB123.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB124/ctB124,msData/complexType/ctB124.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctB125/ctB125,msData/complexType/ctB125.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctD034/ctD034,msData/complexType/ctD034.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctD041/ctD041,msData/complexType/ctD041.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctD042/ctD042,msData/complexType/ctD042.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctD043/ctD043,msData/complexType/ctD043.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctE005/ctE005,msData/complexType/ctE005.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctE011/ctE011,msData/complexType/ctE011.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctE012/ctE012,msData/complexType/ctE012.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctE013/ctE013,msData/complexType/ctE013.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctE014/ctE014,msData/complexType/ctE014.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctE016/ctE016,msData/complexType/ctE016.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG003/ctG003,msData/complexType/ctG003.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG004/ctG004,msData/complexType/ctG004.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG005/ctG005,msData/complexType/ctG005.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG006/ctG006,msData/complexType/ctG006.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG015/ctG015,msData/complexType/ctG015.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG016/ctG016,msData/complexType/ctG016.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG017/ctG017,msData/complexType/ctG017.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG018/ctG018,msData/complexType/ctG018.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG024/ctG024,msData/complexType/ctG024.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG027/ctG027,msData/complexType/ctG027.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG028/ctG028,msData/complexType/ctG028.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG029/ctG029,msData/complexType/ctG029.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG030/ctG030,msData/complexType/ctG030.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG036/ctG036,msData/complexType/ctG036.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG039/ctG039,msData/complexType/ctG039.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG040/ctG040,msData/complexType/ctG040.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG041/ctG041,msData/complexType/ctG041.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG042/ctG042,msData/complexType/ctG042.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG048/ctG048,msData/complexType/ctG048.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG051/ctG051,msData/complexType/ctG051.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG052/ctG052,msData/complexType/ctG052.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG053/ctG053,msData/complexType/ctG053.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG054/ctG054,msData/complexType/ctG054.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG059/ctG059,msData/complexType/ctG059.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG062/ctG062,msData/complexType/ctG062.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG063/ctG063,msData/complexType/ctG063.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG064/ctG064,msData/complexType/ctG064.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG065/ctG065,msData/complexType/ctG065.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG070/ctG070,msData/complexType/ctG070.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG073/ctG073,msData/complexType/ctG073.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG074/ctG074,msData/complexType/ctG074.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG075/ctG075,msData/complexType/ctG075.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG076/ctG076,msData/complexType/ctG076.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG077/ctG077,msData/complexType/ctG077.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG078/ctG078,msData/complexType/ctG078.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG079/ctG079,msData/complexType/ctG079.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG080/ctG080,msData/complexType/ctG080.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctG081/ctG081,msData/complexType/ctG081.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH003/ctH003,msData/complexType/ctH003.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH004/ctH004,msData/complexType/ctH004.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH005/ctH005,msData/complexType/ctH005.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH006/ctH006,msData/complexType/ctH006.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH012/ctH012,msData/complexType/ctH012.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH015/ctH015,msData/complexType/ctH015.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH016/ctH016,msData/complexType/ctH016.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH017/ctH017,msData/complexType/ctH017.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH018/ctH018,msData/complexType/ctH018.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH024/ctH024,msData/complexType/ctH024.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH027/ctH027,msData/complexType/ctH027.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH028/ctH028,msData/complexType/ctH028.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH029/ctH029,msData/complexType/ctH029.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH030/ctH030,msData/complexType/ctH030.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH036/ctH036,msData/complexType/ctH036.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH039/ctH039,msData/complexType/ctH039.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH040/ctH040,msData/complexType/ctH040.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH041/ctH041,msData/complexType/ctH041.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH042/ctH042,msData/complexType/ctH042.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH048/ctH048,msData/complexType/ctH048.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH051/ctH051,msData/complexType/ctH051.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH052/ctH052,msData/complexType/ctH052.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH053/ctH053,msData/complexType/ctH053.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH054/ctH054,msData/complexType/ctH054.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH059/ctH059,msData/complexType/ctH059.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH062/ctH062,msData/complexType/ctH062.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH063/ctH063,msData/complexType/ctH063.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH064/ctH064,msData/complexType/ctH064.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH065/ctH065,msData/complexType/ctH065.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH070/ctH070,msData/complexType/ctH070.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH073/ctH073,msData/complexType/ctH073.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH074/ctH074,msData/complexType/ctH074.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH075/ctH075,msData/complexType/ctH075.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH076/ctH076,msData/complexType/ctH076.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH077/ctH077,msData/complexType/ctH077.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH078/ctH078,msData/complexType/ctH078.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH079/ctH079,msData/complexType/ctH079.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH080/ctH080,msData/complexType/ctH080.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-ComplexType2006-07-15/ctH081/ctH081,msData/complexType/ctH081.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idA020/idA020,msData/identityConstraint/idA020.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idA021/idA021,msData/identityConstraint/idA021.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idA023/idA023,msData/identityConstraint/idA023.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idA024/idA024,msData/identityConstraint/idA024.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idA044/idA044,msData/identityConstraint/idA044.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idA046/idA046,msData/identityConstraint/idA046.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idB020/idB020,msData/identityConstraint/idB020.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idB021/idB021,msData/identityConstraint/idB021.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idB023/idB023,msData/identityConstraint/idB023.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idB024/idB024,msData/identityConstraint/idB024.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idB044/idB044,msData/identityConstraint/idB044.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idB046/idB046,msData/identityConstraint/idB046.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idC020/idC020,msData/identityConstraint/idC020.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idC021/idC021,msData/identityConstraint/idC021.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idC023/idC023,msData/identityConstraint/idC023.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idC024/idC024,msData/identityConstraint/idC024.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idC047/idC047,msData/identityConstraint/idC047.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idC049/idC049,msData/identityConstraint/idC049.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idD011/idD011,msData/identityConstraint/idD011.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idD018/idD018,msData/identityConstraint/idD018.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idD019/idD019,msData/identityConstraint/idD019.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idD020/idD020,msData/identityConstraint/idD020.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idD021/idD021,msData/identityConstraint/idD021.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idD022/idD022,msData/identityConstraint/idD022.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idD023/idD023,msData/identityConstraint/idD023.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idD024/idD024,msData/identityConstraint/idD024.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idD025/idD025,msData/identityConstraint/idD025.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idD026/idD026,msData/identityConstraint/idD026.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idD027/idD027,msData/identityConstraint/idD027.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idD028/idD028,msData/identityConstraint/idD028.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idD029/idD029,msData/identityConstraint/idD029.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idD030/idD030,msData/identityConstraint/idD030.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idD031/idD031,msData/identityConstraint/idD031.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idD032/idD032,msData/identityConstraint/idD032.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idD033/idD033,msData/identityConstraint/idD033.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idE007/idE007,msData/identityConstraint/idE007.xsd,s4s-elt-invalid-content.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idE011/idE011,msData/identityConstraint/idE011.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idE018/idE018,msData/identityConstraint/idE018.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idE019/idE019,msData/identityConstraint/idE019.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idE020/idE020,msData/identityConstraint/idE020.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idE021/idE021,msData/identityConstraint/idE021.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idE022/idE022,msData/identityConstraint/idE022.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idE023/idE023,msData/identityConstraint/idE023.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idE024/idE024,msData/identityConstraint/idE024.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idE025/idE025,msData/identityConstraint/idE025.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idE026/idE026,msData/identityConstraint/idE026.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idE027/idE027,msData/identityConstraint/idE027.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idE028/idE028,msData/identityConstraint/idE028.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idE029/idE029,msData/identityConstraint/idE029.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idE030/idE030,msData/identityConstraint/idE030.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idE031/idE031,msData/identityConstraint/idE031.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idE032/idE032,msData/identityConstraint/idE032.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idE033/idE033,msData/identityConstraint/idE033.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-IdentityConstraint2006-07-15/idZ003/idZ003,msData/identityConstraint/idZ003.xml,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-Notations2006-07-15/notatG001/notatG001,msData/notations/notatG001.xsd,s4s-elt-character
+Ошибка,Структура и текст,MS-Notations2006-07-15/notatG002/notatG002,msData/notations/notatG002.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-Notations2006-07-15/notatG003/notatG003,msData/notations/notatG003.xsd,s4s-elt-character
+Ошибка,Структура и текст,MS-SimpleType2006-07-15/stB004/stB004,msData/simpleType/stB004.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-SimpleType2006-07-15/stB007/stB007,msData/simpleType/stB007.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-SimpleType2006-07-15/stB009/stB009,msData/simpleType/stB009.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-SimpleType2006-07-15/stB013/stB013,msData/simpleType/stB013.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-SimpleType2006-07-15/stB019/stB019,msData/simpleType/stB019.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-SimpleType2006-07-15/stB020/stB020,msData/simpleType/stB020.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-SimpleType2006-07-15/stB021/stB021,msData/simpleType/stB021.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-SimpleType2006-07-15/stB022/stB022,msData/simpleType/stB022.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-SimpleType2006-07-15/stB023/stB023,msData/simpleType/stB023.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-SimpleType2006-07-15/stB024/stB024,msData/simpleType/stB024.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-SimpleType2006-07-15/stC011/stC011,msData/simpleType/stC011.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-SimpleType2006-07-15/stC027/stC027,msData/simpleType/stC027.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-SimpleType2006-07-15/stC029/stC029,msData/simpleType/stC029.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-SimpleType2006-07-15/stD015/stD015,msData/simpleType/stD015.xsd,s4s-elt-must-match.1
+Ошибка,Структура и текст,MS-Wildcards2006-07-15/wildQ001/wildQ001,msData/wildcards/wildQ001.xsd,s4s-elt-invalid-content.1
+Разница версий,Группа all,MS-Additional2006-07-15/addB095/addB095,msData/additional/addB095.xsd,cos-all-limited.2
+Разница версий,Группа all,MS-ModelGroups2006-07-15/mgA016/mgA016,msData/modelGroups/mgA016.xsd,cos-all-limited.1.2
+Разница версий,Значение атрибута,MS-ModelGroups2006-07-15/mgO001/mgO001,msData/modelGroups/mgO001.xsd,s4s-att-invalid-value
+Разница версий,Значение атрибута,MS-ModelGroups2006-07-15/mgO018/mgO018,msData/modelGroups/mgO018.xsd,s4s-att-invalid-value
+Разница версий,Правила ID,MS-ComplexType2006-07-15/ctM004/ctM004,msData/complexType/ctM004.xsd,ct-props-correct.5
+Разница версий,Правила ID,MS-Element2006-07-15/elemZ032a/elemZ032a,msData/element/elemZ032a.xsd,e-props-correct.5
+Спорно,Значение атрибута,MS-Annotations2006-07-15/annotF001/annotF001,msData/annotations/annotF001.xsd,s4s-att-invalid-value

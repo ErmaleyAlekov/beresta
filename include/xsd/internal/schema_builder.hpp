@@ -257,6 +257,10 @@ namespace beresta::xsd::detail
         // ---- The structure of a schema document (schema_builder_structure.cpp) ----
         void checkDocumentStructure(const Element& root) const;
         void checkIdAttribute(const Element& element, std::set<std::string>& seen) const;
+        void checkSchemaGrammar(const Element& element) const;
+        std::string registerResource(const Element& directive, const SchemaSource& source,
+            const Resource& resource, const std::string& expected);
+        void checkGrammarAttributes(const Element& element, std::string_view attributes) const;
         void checkChildOrder(const Element& element) const;
         void checkGroupChild(const Element& parent, const Element& child, std::size_t& models) const;
         void checkNCName(const Element& where, std::string_view attribute, const std::string& value) const;
@@ -353,14 +357,15 @@ namespace beresta::xsd::detail
         // ---- Атрибуты (schema_builder_attributes.cpp) ----
         // ---- Attributes (schema_builder_attributes.cpp) ----
         std::optional<AttributeWildcard> buildAttributes(const Element& parent, const SchemaSource& source,
-            ComplexType& owner, std::size_t depth);
+            ComplexType& owner, std::size_t depth, std::set<const Element*>* uses = nullptr);
         std::optional<AttributeWildcard> attributeGroupWildcard(const Element& reference, ComplexType& owner,
-            std::size_t depth);
+            std::size_t depth, std::set<const Element*>& uses);
         AttributeUse buildAttributeUse(const Element& definition, const SchemaSource& source,
             bool global);
         const Element& resolveAttributeReference(const Element& definition, AttributeUse& use,
             const SchemaSource*& typeSource);
         void addAttribute(ComplexType& owner, AttributeUse use) const;
+        bool inheritUses(ComplexType& type, const ComplexType& base, bool extension);
 
         // ---- Подстановочные атрибуты (schema_builder_wildcards.cpp) ----
         // ---- Attribute wildcards (schema_builder_wildcards.cpp) ----
@@ -373,8 +378,8 @@ namespace beresta::xsd::detail
         Schema& _schema;
         SchemaLoadOptions _options;
         std::deque<SchemaSource> _sources;
+        std::map<const ComplexType*, std::map<QualifiedKey, const Element*>> _attributeOrigins;
         std::vector<std::unique_ptr<Document>> _loaded;
-        std::set<std::string> _loadedUris;
         std::map<std::string, std::string> _loadedBy;
         std::map<std::string, std::map<QualifiedKey, Definition>> _definitions;
         std::map<QualifiedKey, ElementDecl*> _builtElements;

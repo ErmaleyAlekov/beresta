@@ -32,6 +32,9 @@ namespace beresta::xsd::detail
         QualifiedKey key(source.targetNamespace, name);
         if (_overridden.count(std::make_pair(kind, key)) != 0)
             return;
+        if ((kind == "simpleType" && findDefinition("complexType", key)) ||
+            (kind == "complexType" && findDefinition("simpleType", key)))
+            fail(child, i18n::format(i18n::Message::SCHEMA_REDEFINITION, {kind, name}));
         if (!registry->emplace(key, Definition{&child, &source}).second)
             fail(child, i18n::format(i18n::Message::SCHEMA_REDEFINITION, {kind, name}));
     }
@@ -59,7 +62,10 @@ namespace beresta::xsd::detail
     {
         std::string location = attributeOr(directive, "schemaLocation", "");
         bool include = !isSchemaElement(directive, "import");
+        std::string expected = include ? source.targetNamespace : attributeOr(directive, "namespace", "");
 
+        if (!include && (expected == source.targetNamespace || (expected.empty() && directive.hasAttribute("namespace"))))
+            fail(directive, i18n::format(i18n::Message::SCHEMA_INVALID_ATTRIBUTE, {"namespace", expected}));
         if (location.empty() && !include)
             return std::string();
         if (location.empty() || _options.resolver == nullptr)
@@ -68,20 +74,7 @@ namespace beresta::xsd::detail
             ResourceRequest{ResourceKind::SCHEMA, "", location, source.baseUri});
         if (!resource.has_value())
             fail(directive, i18n::format(i18n::Message::SCHEMA_LOAD_FAILED, {location}));
-        if (!_loadedUris.insert(resource->uri).second)
-            return resource->uri;
-        _loadedBy[resource->uri] = source.baseUri;
-        ParserOptions parserOptions;
-        parserOptions.trackLocations = true;
-        _loaded.push_back(std::make_unique<Document>(XmlParser(parserOptions).parse(resource->content)));
-        const Element* root = _loaded.back()->getRoot();
-        if (root == nullptr || !isSchemaElement(*root, "schema"))
-            fail(directive, i18n::format(i18n::Message::SCHEMA_NOT_A_SCHEMA, {location}));
-        std::string chameleon;
-        if (include)
-            chameleon = source.targetNamespace;
-        addDocument(*root, resource->uri, chameleon);
-        return resource->uri;
+        return registerResource(directive, source, *resource, expected);
     }
 
     // Реестры глобальных определений по видам компонентов

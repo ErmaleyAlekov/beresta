@@ -397,6 +397,7 @@ namespace beresta::i18n
         LANGUAGE_UNKNOWN,
         SCHEMA_ANNOTATION_POSITION,
         SCHEMA_CHILD_NOT_ALLOWED,
+        SCHEMA_CONTENT_INCOMPLETE,
         SCHEMA_NOT_NCNAME,
         SCHEMA_DUPLICATE_ID,
         SCHEMA_ALL_OCCURS,
@@ -432,6 +433,7 @@ namespace beresta::i18n
         SCHEMA_INVALID_ATTRIBUTE,
         XSD_RESOURCE_LIMIT,
         HANDLE_WRONG_TYPE,
+        SCHEMA_COMPONENT_CONSTRAINT,
 
         // Число сообщений (не сообщение) / The number of messages (not a message)
         COUNT

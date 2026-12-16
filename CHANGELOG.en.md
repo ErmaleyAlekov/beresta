@@ -5,6 +5,17 @@
 Versions follow [semantic versioning](https://semver.org/). The entire version section
 is included in the release description on GitHub and Gitverse.
 
+## 2.4.0 — 2026-12-16
+
+Beresta now rejects a number of invalid XSD documents it previously accepted. When upgrading, check schemas that use `ref`, derived types or group redefinitions.
+
+- Schema compilation checks child elements and their order, attributes allowed in each context, their values and combinations.
+- Fixed identity constraint paths in `selector` and `field`, `NOTATION` references, duplicate type names and namespace checks for included schemas.
+- Strengthened checks for attribute inheritance, `fixed`, groups, content models and `xs:redefine`. UPA and particle restriction checks remain partial.
+- All 283 unit tests passed. XML CTS passed 2,001 of 2,001 applicable cases with 584 skips.
+- W3C XSTS mismatches fell from 452 to 159 after grammar checks and to 24 after component checks. Results matched 38,154 of 38,178 applicable cases (99.9%) and 38,154 of all 39,420 cases (96.8%). There were 357 known limitations and 885 skips.
+- Nine mismatches involve schemas also accepted by an independent XSD 1.1 processor. The other 15 involve schema selection or loading for instance tests. The main run retains the original selection rules. See `tests/comparison` and `tests/xsts` for data, case lists and reproduction steps.
+
 ## 2.3.0 — 2026-11-22
 
 During manual code review, Aleksei Ermakov found that symbolic links could take the resolver outside its root

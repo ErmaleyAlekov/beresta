@@ -1,4 +1,5 @@
 #include "xsd/internal/schema_builder.hpp"
+#include "exception/dom_exception.hpp"
 #include "i18n/i18n.hpp"
 #include "utils/qualified_name.hpp"
 
@@ -18,23 +19,33 @@ namespace beresta::xsd::detail
     ** of the groups; without an own one — the intersection of the group wildcards; nullopt — no wildcard.
     */
     std::optional<AttributeWildcard> SchemaBuilder::buildAttributes(const Element& parent,
-        const SchemaSource& source, ComplexType& owner, std::size_t depth)
+        const SchemaSource& source, ComplexType& owner, std::size_t depth, std::set<const Element*>* uses)
     {
         NestingGuard nesting(*this, parent);
         std::optional<AttributeWildcard> own;
         std::optional<AttributeWildcard> groups;
+        std::set<const Element*> local;
+        if (!uses) uses = &local;
 
         if (depth > 32)
             fail(parent, i18n::format(i18n::Message::SCHEMA_ATTRIBUTE_GROUPS_TOO_DEEP));
         for (const Element* child : schemaChildren(parent))
         {
             std::string_view kind = child->getLocalName();
-            if (kind == "attribute")
-                addAttribute(owner, buildAttributeUse(*child, source, false));
+            if (kind == "attribute" && uses->insert(child).second)
+            {
+                AttributeUse use = buildAttributeUse(*child, source, false);
+                if (!use.prohibited || isSchemaElement(parent, "restriction"))
+                {
+                    if (_incomplete.count(&owner))
+                        _attributeOrigins[&owner][{use.namespaceUri, use.name}] = child;
+                    addAttribute(owner, std::move(use));
+                }
+            }
             else if (kind == "anyAttribute")
                 own = readAttributeWildcard(*child, source);
             else if (kind == "attributeGroup")
-                mergeGroupWildcard(groups, attributeGroupWildcard(*child, owner, depth), *child);
+                mergeGroupWildcard(groups, attributeGroupWildcard(*child, owner, depth, *uses), *child);
         }
         if (!own.has_value())
             return groups;
@@ -45,7 +56,7 @@ namespace beresta::xsd::detail
     // Ссылка xs:attributeGroup ref="...": атрибуты группы — в owner, её шаблон — результат
     // An xs:attributeGroup ref="..." reference: the group's attributes go into owner, its wildcard is the result
     std::optional<AttributeWildcard> SchemaBuilder::attributeGroupWildcard(const Element& reference,
-        ComplexType& owner, std::size_t depth)
+        ComplexType& owner, std::size_t depth, std::set<const Element*>& uses)
     {
         std::string name = attributeOr(reference, "ref", "");
         const Definition* group = referencedDefinition(reference, "attributeGroup",
@@ -53,7 +64,7 @@ namespace beresta::xsd::detail
 
         if (group == nullptr)
             fail(reference, i18n::format(i18n::Message::SCHEMA_ATTRIBUTE_GROUP_MISSING, {name}));
-        return buildAttributes(*group->element, *group->source, owner, depth + 1);
+        return buildAttributes(*group->element, *group->source, owner, depth + 1, &uses);
     }
 
     /*
@@ -90,7 +101,11 @@ namespace beresta::xsd::detail
         use.prohibited = usage == "prohibited";
         if (&typed != &definition)
             readValueConstraints(typed, use.defaultValue, use.fixedValue);
+        auto original = use.fixedValue;
         readValueConstraints(definition, use.defaultValue, use.fixedValue);
+        if (original && (definition.hasAttribute("default") ||
+            (use.fixedValue && !valuesEqual(*use.type, *original, *use.fixedValue))))
+            fail(definition, i18n::format(i18n::Message::SCHEMA_INVALID_ATTRIBUTE, {"fixed", use.name}));
         checkValueConstraints(definition, TypeRef{use.type, nullptr}, use.defaultValue, use.fixedValue);
         return use;
     }
@@ -116,18 +131,14 @@ namespace beresta::xsd::detail
         return *target->element;
     }
 
-    // Атрибут с тем же именем (например, унаследованный) заменяется новым использованием
-    // An attribute with the same name (for example, an inherited one) is replaced with the new use
+    // Разные локальные объявления должны иметь разные имена.
+    // Distinct local uses must have distinct expanded names.
     void SchemaBuilder::addAttribute(ComplexType& owner, AttributeUse use) const
     {
-        for (AttributeUse& existing : owner.attributes)
-        {
+        for (const AttributeUse& existing : owner.attributes)
             if (existing.name == use.name && existing.namespaceUri == use.namespaceUri)
-            {
-                existing = std::move(use);
-                return;
-            }
-        }
+                throw DomException(DomErrorCode::SCHEMA_ERROR,
+                    i18n::format(i18n::Message::SCHEMA_REDEFINITION, {"attribute", use.name}));
         owner.attributes.push_back(std::move(use));
     }
 }

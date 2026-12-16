@@ -1,4 +1,5 @@
 #include "xsd/internal/schema_builder.hpp"
+#include "xsd/internal/schema_constraints.hpp"
 #include "i18n/i18n.hpp"
 
 #include <utility>
@@ -8,7 +9,7 @@ namespace beresta::xsd::detail
     // Строитель заполняет переданную схему
     // The builder fills the given schema
     SchemaBuilder::SchemaBuilder(Schema& schema, const SchemaLoadOptions& options)
-        : _schema(schema), _options(options), _sources(), _loaded(), _loadedUris(), _loadedBy(),
+        : _schema(schema), _options(options), _sources(), _loaded(), _loadedBy(),
           _definitions(), _builtElements(), _builtLocals(), _builtTypes(), _incomplete(), _pendingTypes(),
           _builtIdentities(),
           _redefinitions(), _redefinedByDocument(), _builtOriginals(), _overridden(), _headTyped(), _valueChecks()
@@ -45,10 +46,10 @@ namespace beresta::xsd::detail
             derivationAttribute(root, "blockDefault", 0, ELEMENT_BLOCK_ALL),
             derivationAttribute(root, "finalDefault", 0, SCHEMA_FINAL_ALL)});
         const SchemaSource& source = _sources.back();
-        if (!baseUri.empty())
-            _loadedUris.insert(baseUri);
         if (!versionAccepted(root))
             return;
+        if (root.hasAttribute("targetNamespace") && source.targetNamespace.empty())
+            fail(root, i18n::format(i18n::Message::SCHEMA_INVALID_ATTRIBUTE, {"targetNamespace", ""}));
         checkDocumentStructure(root);
         for (const Element* child : schemaChildren(root))
         {
@@ -92,9 +93,20 @@ namespace beresta::xsd::detail
         for (const QualifiedKey& key : types)
             resolveType(key);
         buildGlobalAttributes();
-        buildNamedGroups();
         checkPendingTypes();
         buildSubstitutionGroups();
+        buildNamedGroups();
+        checkPendingTypes();
+        for (const auto& type : _schema._complexTypes)
+        {
+            if (!type.hasParticle) continue;
+            if (!consistentElements(type))
+                fail(*_sources.front().root, i18n::format(i18n::Message::SCHEMA_COMPONENT_CONSTRAINT,
+                    {"cos-element-consistent", type.name}));
+            if (!deterministicModel(type))
+                fail(*_sources.front().root, i18n::format(i18n::Message::SCHEMA_COMPONENT_CONSTRAINT,
+                    {"cos-nonambig", type.name}));
+        }
         resolveKeyReferences();
         checkElementValues();
     }

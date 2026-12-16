@@ -88,7 +88,13 @@ namespace beresta::xsd::detail
             fail(child, i18n::format(i18n::Message::SCHEMA_REDEFINE_TWICE, {kind, name}));
         checkSelfDerivation(child, key);
         checkSelfReferences(child, key);
-        _redefinitions[&child] = Redefinition{kind, key, found->second};
+        // Две директивы могут указывать на один исходный документ.
+        // Sibling redefinitions can target the same original document.
+        Definition original = found->second;
+        auto previous = _redefinitions.find(original.element);
+        if (previous != _redefinitions.end() && previous->second.original.source->baseUri == targetUri)
+            original = previous->second.original;
+        _redefinitions[&child] = Redefinition{kind, key, original};
         found->second = Definition{&child, &source};
     }
 

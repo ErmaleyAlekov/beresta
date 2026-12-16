@@ -45,6 +45,7 @@ namespace beresta::xsd::detail
             std::size_t depth = pending.back().second;
             pending.pop_back();
             checkIdAttribute(current, seen);
+            checkSchemaGrammar(current);
             if (isSchemaElement(current, "appinfo") || isSchemaElement(current, "documentation"))
                 continue;
             if (!isSchemaElement(current, "schema") && !isSchemaElement(current, "redefine")

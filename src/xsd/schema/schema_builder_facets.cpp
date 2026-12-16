@@ -47,7 +47,12 @@ namespace beresta::xsd::detail
             if (kind == "pattern")
                 patterns.push_back(std::make_shared<Regex>(raw));
             else if (kind == "enumeration")
+            {
+                if (type.primitive == Primitive::NOTATION_TYPE &&
+                    !findDefinition("notation", resolveQName(*facet, normalizeWhiteSpace(raw, WhiteSpace::COLLAPSE))))
+                    fail(*facet, i18n::format(i18n::Message::SCHEMA_COMPONENT_CONSTRAINT, {"src-resolve (NOTATION)", raw}));
                 step.enumeration.push_back(raw);
+            }
             else
                 applyNamedFacet(type, step, *facet);
         }

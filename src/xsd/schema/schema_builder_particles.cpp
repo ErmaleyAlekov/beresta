@@ -42,7 +42,7 @@ namespace beresta::xsd::detail
             // In xs:all any child is allowed once, so such a particle must be removed;
             // in sequence / choice it cannot be repeated even once anyway.
             content::Particle part = buildParticle(*child, source, owner, depth + 1);
-            if (part.maxOccurs != 0 || group.kind != content::ParticleKind::ALL)
+            if (part.maxOccurs != 0)
                 group.children.push_back(std::move(part));
         }
         readOccurs(definition, group);
@@ -79,6 +79,8 @@ namespace beresta::xsd::detail
             fail(reference, i18n::format(i18n::Message::SCHEMA_ALL_GROUP_NESTED, {name, place}));
         content::Particle group = buildParticle(*model.front(), *named->source, owner, depth + 1);
         readOccurs(reference, group);
+        if (group.kind == content::ParticleKind::ALL && group.maxOccurs > 1)
+            fail(reference, i18n::format(i18n::Message::SCHEMA_INVALID_ATTRIBUTE, {"maxOccurs", name}));
         return group;
     }
 

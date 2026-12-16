@@ -390,6 +390,8 @@ namespace beresta::i18n
         {Message::LANGUAGE_UNKNOWN, "неизвестный язык сообщений \"{0}\"; доступны: {1}"},
         {Message::SCHEMA_ANNOTATION_POSITION, "xs:annotation в xs:{0} должна быть первой и единственной"},
         {Message::SCHEMA_CHILD_NOT_ALLOWED, "xs:{0} не допускается внутри xs:{1}"},
+            {Message::SCHEMA_CONTENT_INCOMPLETE, "в xs:{0} отсутствует обязательный дочерний элемент ({1})"},
+            {Message::SCHEMA_COMPONENT_CONSTRAINT, "нарушено правило XML Schema {0} для компонента «{1}»"},
         {Message::SCHEMA_NOT_NCNAME, "значение {0}=\"{1}\" не является NCName"},
         {Message::SCHEMA_DUPLICATE_ID, "повторный id \"{0}\" в документе схемы"},
         {Message::SCHEMA_ALL_OCCURS, "у xs:all minOccurs и maxOccurs могут быть только 0 или 1"},

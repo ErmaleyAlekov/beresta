@@ -1,4 +1,5 @@
 #include "xsd/internal/schema_builder.hpp"
+#include "xsd/internal/schema_constraints.hpp"
 #include "i18n/i18n.hpp"
 #include "utils/xml_tokens.hpp"
 
@@ -61,6 +62,8 @@ namespace beresta::xsd::detail
         {
             type.variety = Variety::LIST;
             type.itemType = simpleTypeReference(*list, "itemType", source);
+            if (!validListItem(*type.itemType))
+                fail(*list, i18n::format(i18n::Message::SCHEMA_INVALID_ATTRIBUTE, {"itemType", "cos-st-restricts.2.1"}));
             type.facets.whiteSpace = WhiteSpace::COLLAPSE;
             checkFinal(*list, type.itemType->finalSet, type.itemType->name, DERIVATION_LIST);
         }
@@ -103,6 +106,8 @@ namespace beresta::xsd::detail
         const SchemaSource& source)
     {
         const SimpleType* base = simpleTypeReference(restriction, "base", source);
+        if (base == builtinType("anySimpleType"))
+            fail(restriction, i18n::format(i18n::Message::SCHEMA_INVALID_ATTRIBUTE, {"base", "cos-st-restricts.1.1"}));
         std::string name = type.name;
         std::string namespaceUri = type.namespaceUri;
 

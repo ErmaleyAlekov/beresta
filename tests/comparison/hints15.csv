@@ -1,0 +1,46 @@
+﻿id,instance,baseline,policy,schemas,result,diagnostic
+MS-Additional2006-07-15/addB063/addB063.i,msData/additional/test72702.xml,нет схемы,first,test72702.imp,no-schema,"[PARSE_ERROR] строка 16, столбец 13: текст вне корневого элемента недопустим"
+MS-Additional2006-07-15/addB063/addB063.i,msData/additional/test72702.xml,нет схемы,last,test72702.imp,no-schema,"[PARSE_ERROR] строка 16, столбец 13: текст вне корневого элемента недопустим"
+MS-Additional2006-07-15/addB063/addB063.i,msData/additional/test72702.xml,нет схемы,last+inline,test72702.imp,no-schema,"[PARSE_ERROR] строка 16, столбец 13: текст вне корневого элемента недопустим"
+MS-Additional2006-07-15/addB120/addB120.i,msData/additional/test73456.xml,нет схемы,first,test73456.xsd,no-schema,"[SCHEMA_ERROR] схема, строка 7: xs:attribute не допускается внутри xs:sequence"
+MS-Additional2006-07-15/addB120/addB120.i,msData/additional/test73456.xml,нет схемы,last,test73456.xsd,no-schema,"[SCHEMA_ERROR] схема, строка 7: xs:attribute не допускается внутри xs:sequence"
+MS-Additional2006-07-15/addB120/addB120.i,msData/additional/test73456.xml,нет схемы,last+inline,test73456.xsd,no-schema,"[SCHEMA_ERROR] схема, строка 7: xs:attribute не допускается внутри xs:sequence"
+MS-Additional2006-07-15/addB124/addB124.i,msData/additional/test79253.xml,нет схемы,first,test79253.xsd,no-schema,"[PARSE_ERROR] строка 236, столбец 5: ожидался </xsd:whitespace>, найден </xsd:restriction>"
+MS-Additional2006-07-15/addB124/addB124.i,msData/additional/test79253.xml,нет схемы,last,test79253.xsd,no-schema,"[PARSE_ERROR] строка 236, столбец 5: ожидался </xsd:whitespace>, найден </xsd:restriction>"
+MS-Additional2006-07-15/addB124/addB124.i,msData/additional/test79253.xml,нет схемы,last+inline,test79253.xsd,no-schema,"[PARSE_ERROR] строка 236, столбец 5: ожидался </xsd:whitespace>, найден </xsd:restriction>"
+MS-Additional2006-07-15/addB138/addB138.i,msData/additional/test84002_a.xml,нет схемы,first,test84002_a.xsd,no-schema,"[NAMESPACE_ERROR] строка 2, столбец 1: префикс ""f"" нельзя связать с пустым URI"
+MS-Additional2006-07-15/addB138/addB138.i,msData/additional/test84002_a.xml,нет схемы,last,test84002_a.xsd,no-schema,"[NAMESPACE_ERROR] строка 2, столбец 1: префикс ""f"" нельзя связать с пустым URI"
+MS-Additional2006-07-15/addB138/addB138.i,msData/additional/test84002_a.xml,нет схемы,last+inline,test84002_a.xsd,no-schema,"[NAMESPACE_ERROR] строка 2, столбец 1: префикс ""f"" нельзя связать с пустым URI"
+MS-Additional2006-07-15/addB139/addB139.i,msData/additional/test84002_b.xml,нет схемы,first,test84002_b.xsd,no-schema,"[NAMESPACE_ERROR] строка 2, столбец 1: префикс ""f"" нельзя связать с пустым URI"
+MS-Additional2006-07-15/addB139/addB139.i,msData/additional/test84002_b.xml,нет схемы,last,test84002_b.xsd,no-schema,"[NAMESPACE_ERROR] строка 2, столбец 1: префикс ""f"" нельзя связать с пустым URI"
+MS-Additional2006-07-15/addB139/addB139.i,msData/additional/test84002_b.xml,нет схемы,last+inline,test84002_b.xsd,no-schema,"[NAMESPACE_ERROR] строка 2, столбец 1: префикс ""f"" нельзя связать с пустым URI"
+MS-Additional2006-07-15/addB156/addB156.i,msData/additional/test93490_2.xml,valid,first,test93490_1.xsd,valid,
+MS-Additional2006-07-15/addB156/addB156.i,msData/additional/test93490_2.xml,valid,last,test93490_2.xsd,invalid,/foo:root: корневой элемент {foo}root не объявлен в схеме
+MS-Additional2006-07-15/addB156/addB156.i,msData/additional/test93490_2.xml,valid,last+inline,test93490_2.xsd,invalid,/foo:root: корневой элемент {foo}root не объявлен в схеме
+MS-Additional2006-07-15/addB158/addB158.i,msData/additional/test93490_4.xml,valid,first,test93490_1.xsd|test93490_3.xsd,valid,
+MS-Additional2006-07-15/addB158/addB158.i,msData/additional/test93490_4.xml,valid,last,test93490_1.xsd|test93490_4.xsd,valid,
+MS-Additional2006-07-15/addB158/addB158.i,msData/additional/test93490_4.xml,valid,last+inline,test93490_1.xsd|test93490_4.xsd,valid,
+MS-Additional2006-07-15/addB159/addB159.i,msData/additional/test93490_5.xml,valid,first,test93490_1.xsd|test93490_3.xsd,valid,
+MS-Additional2006-07-15/addB159/addB159.i,msData/additional/test93490_5.xml,valid,last,test93490_2.xsd|test93490_3.xsd,invalid,/foo:root: корневой элемент {foo}root не объявлен в схеме
+MS-Additional2006-07-15/addB159/addB159.i,msData/additional/test93490_5.xml,valid,last+inline,test93490_2.xsd|test93490_3.xsd,invalid,/foo:root: корневой элемент {foo}root не объявлен в схеме
+MS-Additional2006-07-15/addB161/addB161.i,msData/additional/test93490_7.xml,valid,first,test93490_5.xsd|test93490_1.xsd|test93490_3.xsd,valid,
+MS-Additional2006-07-15/addB161/addB161.i,msData/additional/test93490_7.xml,valid,last,test93490_6.xsd|test93490_1.xsd|test93490_3.xsd,invalid,/root: корневой элемент {}root не объявлен в схеме
+MS-Additional2006-07-15/addB161/addB161.i,msData/additional/test93490_7.xml,valid,last+inline,test93490_6.xsd|test93490_1.xsd|test93490_3.xsd,invalid,/root: корневой элемент {}root не объявлен в схеме
+MS-Additional2006-07-15/addB162/addB162.i,msData/additional/test93490_8.xml,valid,first,test93490_5.xsd|test93490_1.xsd|test93490_3.xsd,valid,
+MS-Additional2006-07-15/addB162/addB162.i,msData/additional/test93490_8.xml,valid,last,test93490_5.xsd|test93490_1.xsd|test93490_4.xsd,valid,
+MS-Additional2006-07-15/addB162/addB162.i,msData/additional/test93490_8.xml,valid,last+inline,test93490_5.xsd|test93490_1.xsd|test93490_4.xsd,valid,
+MS-Additional2006-07-15/addB164/addB164.i,msData/additional/test93490_10.xml,valid,first,test93490_5.xsd|test93490_1.xsd|test93490_3.xsd,valid,
+MS-Additional2006-07-15/addB164/addB164.i,msData/additional/test93490_10.xml,valid,last,test93490_6.xsd|test93490_1.xsd|test93490_3.xsd,invalid,/root: корневой элемент {}root не объявлен в схеме
+MS-Additional2006-07-15/addB164/addB164.i,msData/additional/test93490_10.xml,valid,last+inline,test93490_6.xsd|test93490_1.xsd|test93490_3.xsd,invalid,/root: корневой элемент {}root не объявлен в схеме
+MS-Additional2006-07-15/addB166/addB166.i,msData/additional/test93490_12.xml,valid,first,test93490_1.xsd,valid,
+MS-Additional2006-07-15/addB166/addB166.i,msData/additional/test93490_12.xml,valid,last,test93490_2.xsd,invalid,/foo:root: корневой элемент {foo}root не объявлен в схеме
+MS-Additional2006-07-15/addB166/addB166.i,msData/additional/test93490_12.xml,valid,last+inline,inline-2.xsd,invalid,/foo:root: корневой элемент {foo}root не объявлен в схеме
+MS-Additional2006-07-15/addB167/addB167.i,msData/additional/test93490_13.xml,valid,first,test93490_5.xsd,valid,
+MS-Additional2006-07-15/addB167/addB167.i,msData/additional/test93490_13.xml,valid,last,test93490_5.xsd,valid,
+MS-Additional2006-07-15/addB167/addB167.i,msData/additional/test93490_13.xml,valid,last+inline,inline-2.xsd,invalid,/root: корневой элемент {}root не объявлен в схеме
+MS-Schema2006-07-15/schA2/schA2.i,msData/schema/schA2.xml,valid,first,schA2_b.xsd,invalid,"/a:root/a:e1/a:a1: элемент недопустим в этой позиции; ожидается модель (a1, a2)"
+MS-Schema2006-07-15/schA2/schA2.i,msData/schema/schA2.xml,valid,last,schA2_b.xsd,invalid,"/a:root/a:e1/a:a1: элемент недопустим в этой позиции; ожидается модель (a1, a2)"
+MS-Schema2006-07-15/schA2/schA2.i,msData/schema/schA2.xml,valid,last+inline,schA2_b.xsd,invalid,"/a:root/a:e1/a:a1: элемент недопустим в этой позиции; ожидается модель (a1, a2)"
+MS-Schema2006-07-15/schA5/schA5.i,msData/schema/schA5.xml,valid,first,schA5_a.xsd|schA5_d.xsd,invalid,"/a:root/b:e1/a1: элемент недопустим в этой позиции; ожидается модель (d1, d2)"
+MS-Schema2006-07-15/schA5/schA5.i,msData/schema/schA5.xml,valid,last,schA5_a.xsd|schA5_d.xsd,invalid,"/a:root/b:e1/a1: элемент недопустим в этой позиции; ожидается модель (d1, d2)"
+MS-Schema2006-07-15/schA5/schA5.i,msData/schema/schA5.xml,valid,last+inline,schA5_a.xsd|schA5_d.xsd,invalid,"/a:root/b:e1/a1: элемент недопустим в этой позиции; ожидается модель (d1, d2)"
