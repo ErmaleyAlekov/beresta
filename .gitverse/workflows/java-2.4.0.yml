@@ -1,0 +1,31 @@
+name: Java 2.4.0
+on:
+  push:
+    branches: [main]
+    paths: ['.gitverse/workflows/java-2.4.0.yml']
+  workflow_dispatch:
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: refs/tags/v2.4.0
+          persist-credentials: false
+      - name: Проверка JAR / Verify JAR
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = fbc95b34d63bb1a2d04c50099d2e234eb5cdeaec
+          url=https://github.com/ErmaleyAlekov/beresta/releases/download/v2.4.0
+          jar=beresta-2.4.0.jar
+          curl --retry 4 -fsSL "$url/$jar" -o "$jar"
+          curl --retry 4 -fsSL "$url/$jar.sha256.txt" -o "$jar.sha256.txt"
+          sha256sum "$jar" | cmp - "$jar.sha256.txt"
+      - name: Загрузка JAR / Upload JAR
+        shell: bash
+        env:
+          GV_API_TOKEN: ${{ secrets.GV_API_TOKEN }}
+        run: |
+          bash tools/release/gitverse_release.sh v2.4.0 /dev/null beresta-2.4.0.jar beresta-2.4.0.jar.sha256.txt

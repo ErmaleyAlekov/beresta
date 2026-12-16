@@ -252,7 +252,8 @@ jobs:
           (cd bindings/wasm && npm pack --pack-destination ../../dist)
           python -m pip wheel bindings/python --no-deps -w dist
           dotnet pack bindings/csharp/Beresta/Beresta.csproj -c Release -o dist
-          mvn -B -q -f bindings/java/pom.xml package && cp bindings/java/target/beresta-*.jar dist/
+          mvn -B -q -f bindings/java/pom.xml package
+          cp "bindings/java/target/beresta-${VERSION}.jar" dist/
           ls -la dist
       - name: Пакеты работают на чистой машине / The packages work on a clean machine
         run: |
